@@ -27,7 +27,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23173F32'/%3E%3Cpath d='M32 14c-1.5 4-5 6-5 11 0 3 2.2 5 5 5s5-2 5-5c0-5-3.5-7-5-11z' fill='%23B58A3A'/%3E%3Cpath d='M18 40c0-4 6-7 14-7s14 3 14 7-6 5-14 5-14-1-14-5z' fill='none' stroke='%23B58A3A' stroke-width='2'/%3E%3Cline x1='32' y1='42' y2='50' x2='32' stroke='%23B58A3A' stroke-width='2'/%3E%3Cline x1='20' y1='50' x2='44' y2='50' stroke='%23B58A3A' stroke-width='2'/%3E%3C/svg%3E">
 
 <link rel="preload" as="image" href="assets/temple-main.jpg">
-<link rel="preload" as="image" href="assets/video-first-frame.jpg">
+<link rel="preload" as="image" href="assets/video-first-frame.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -263,7 +263,7 @@ button{ font-family:inherit; cursor:pointer; }
   position:absolute;
   inset:0;
   z-index:4;
-  background-image:url('assets/video-first-frame.jpg');
+  background-image:url('assets/video-first-frame.png');
   background-size:cover;
   background-position:center;
   display:flex;
@@ -737,6 +737,10 @@ main.is-visible{ opacity:1; transition:opacity 1.2s var(--ease-soft); }
   object-position:top center;
   border:1px solid rgba(201,163,96,.5);
 }
+.location-card .location-thumb--svg{
+  background:radial-gradient(circle at 30% 30%, rgba(23,63,50,.92), rgba(23,63,50,.98));
+  color:var(--gold-soft);
+}
 .location-card .location-name{
   flex:1 1 auto;
   font-family:var(--font-display);
@@ -1044,7 +1048,7 @@ main.is-visible{ opacity:1; transition:opacity 1.2s var(--ease-soft); }
      OPENING VIDEO
      ============================================================ -->
 <div id="opening">
-  <video id="opening-video" muted playsinline webkit-playsinline preload="none" poster="assets/video-first-frame.jpg">
+  <video id="opening-video" muted playsinline webkit-playsinline preload="none" poster="assets/video-first-frame.png">
     <source src="assets/opening-video.mp4" type="video/mp4">
   </video>
   <div class="opening-fade-veil"></div>
@@ -1242,7 +1246,13 @@ main.is-visible{ opacity:1; transition:opacity 1.2s var(--ease-soft); }
         </a>
 
         <a class="location-card reveal" href="https://www.google.com/maps/search/?api=1&amp;query=Kailath+Hotel+Thiruvalla+Kerala+689101" target="_blank" rel="noopener">
-          <img class="location-thumb" src="assets/location-sangeeth.jpg" alt="Reception — Kailath Hotel, Thiruvalla" width="44" height="44" loading="lazy">
+          <svg class="location-thumb location-thumb--svg" viewBox="0 0 44 44" width="44" height="44" aria-hidden="true">
+            <path d="M12.5 14h6l-.8 6.5a2.2 2.2 0 0 1-4.4 0L12.5 14z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M15.5 22.5V30M12.5 30h6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M25.5 14h6l-.8 6.5a2.2 2.2 0 0 1-4.4 0L25.5 14z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M28.5 22.5V30M25.5 30h6" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M22 9v3M20.5 10.5h3" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
           <span class="location-name">Reception</span>
           <span class="location-cta">View Location <span class="arrow">&rarr;</span></span>
         </a>
@@ -1262,21 +1272,21 @@ main.is-visible{ opacity:1; transition:opacity 1.2s var(--ease-soft); }
       <div class="family-grid">
         <div class="family-block reveal">
           <div class="who">Groom's Family</div>
-          <div class="parents">Son of Mr. M. D. Sasikumar<br>&amp; Mrs. Nirmala Sasikumar</div>
+          <div class="parents">M. D. Sasikumar<br>&amp; Nirmala Sasikumar</div>
           <div class="place">Ajith Villa, Kompady, Manjadi P.O., Thiruvalla</div>
           <div class="family-divider" style="margin-top:20px;"></div>
         </div>
         <div class="family-block reveal">
           <div class="who">Bride's Family</div>
-          <div class="parents">Daughter of Mr. V. S. Jayachandran<br>&amp; Mrs. Shija Jayachandran</div>
-          <div class="place">Valiyavazhayil (H), Kallar, Vattayar P.O., Peechadu, Idukki</div>
+          <div class="parents">D/o V. S. Jayachandran<br>&amp; Shija Jayachandran</div>
+          <div class="place">Valiyavazhayil (H), Kallar, Vattayar P.O.,<br>Peechadu, Idukki</div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- GALLERY -->
-  <!-- <section id="gallery" class="section bg-gallery">
+  <section id="gallery" class="section bg-gallery">
     <div class="section-inner">
       <div class="eyebrow reveal">Moments</div>
       <h2 class="section-title reveal">Gallery</h2>
@@ -1328,10 +1338,54 @@ main.is-visible{ opacity:1; transition:opacity 1.2s var(--ease-soft); }
               </div>
             </div>
           </figure>
+
+          <figure class="photo-card photo-card--sm"
+                  data-enter="left" data-speed="-0.05"
+                  style="--rot:1.8deg;--nudge-y:6px;--scale:.98;--drift-delay:.4s;">
+            <div class="photo-card__inner">
+              <div class="photo-card__paper" data-full="assets/gallery/gallery-4.jpg" data-lightbox>
+                <img loading="lazy" decoding="async" src="assets/gallery/gallery-4.jpg"
+                     alt="Ajith and Anusha wedding gallery photograph 4">
+              </div>
+            </div>
+          </figure>
+
+          <figure class="photo-card photo-card--lg"
+                  data-enter="up" data-speed="0.04"
+                  style="--rot:-1.9deg;--nudge-y:-6px;--scale:1;--drift-delay:.9s;">
+            <div class="photo-card__inner">
+              <div class="photo-card__paper" data-full="assets/gallery/gallery-5.jpg" data-lightbox>
+                <img loading="lazy" decoding="async" src="assets/gallery/gallery-5.jpg"
+                     alt="Ajith and Anusha wedding gallery photograph 5">
+              </div>
+            </div>
+          </figure>
+
+          <figure class="photo-card photo-card--md"
+                  data-enter="right" data-speed="-0.06"
+                  style="--rot:2.5deg;--nudge-y:12px;--scale:.97;--drift-delay:1.4s;">
+            <div class="photo-card__inner">
+              <div class="photo-card__paper" data-full="assets/gallery/gallery-6.jpg" data-lightbox>
+                <img loading="lazy" decoding="async" src="assets/gallery/gallery-6.jpg"
+                     alt="Ajith and Anusha wedding gallery photograph 6">
+              </div>
+            </div>
+          </figure>
+
+          <figure class="photo-card photo-card--md"
+                  data-enter="up" data-speed="0.05"
+                  style="--rot:-2.1deg;--nudge-y:-4px;--scale:.98;--drift-delay:.7s;">
+            <div class="photo-card__inner">
+              <div class="photo-card__paper" data-full="assets/gallery/gallery-7.jpg" data-lightbox>
+                <img loading="lazy" decoding="async" src="assets/gallery/gallery-7.jpg"
+                     alt="Ajith and Anusha wedding gallery photograph 7">
+              </div>
+            </div>
+          </figure>
         </div>
       </div>
     </div>
-  </section> -->
+  </section>
 
   <!-- RSVP -->
   <section id="rsvp" class="section bg-f bg-f-rsvp">
@@ -1379,7 +1433,7 @@ main.is-visible{ opacity:1; transition:opacity 1.2s var(--ease-soft); }
      BACKGROUND MUSIC — persistent across the whole visit
      ============================================================ -->
 <audio id="bg-music" loop preload="none">
-  <source src="assets/wedding-music.mp3" type="audio/mpeg">
+  <source src="assets/music.mp3" type="audio/mpeg">
 </audio>
 <button id="music-toggle" class="music-toggle is-hidden" aria-label="Toggle wedding music" aria-pressed="true">
   <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
